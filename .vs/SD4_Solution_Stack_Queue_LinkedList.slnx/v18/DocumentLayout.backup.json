@@ -1,0 +1,582 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_runner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|solutionrelative:sd4_runner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\benchmark\\benchmarkhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\benchmark\\benchmarkhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_runner\\runall\\runall_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|solutionrelative:sd4_runner\\runall\\runall_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_runner\\runall\\runall_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|solutionrelative:sd4_runner\\runall\\runall_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_runner\\runall\\runall_master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|solutionrelative:sd4_runner\\runall\\runall_master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\stack\\fixedstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\stack\\fixedstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\stack\\dynamicstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\stack\\dynamicstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\linkedlist\\singlylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\linkedlist\\singlylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\exercices\\structurescode\\exercices_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\exercices\\structurescode\\exercices_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\exercices\\structurescode\\exercices_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\exercices\\structurescode\\exercices_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\exercices\\structurescode\\exercices_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\exercices\\structurescode\\exercices_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\exercices\\conventionnelcode\\exercices_conventionnels_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\exercices\\conventionnelcode\\exercices_conventionnels_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\exercices\\conventionnelcode\\exercices_conventionnels_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\exercices\\conventionnelcode\\exercices_conventionnels_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\exercices\\conventionnelcode\\exercices_conventionnels_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\exercices\\conventionnelcode\\exercices_conventionnels_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\linkedlist\\circularlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\linkedlist\\circularlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\linkedlist\\doublylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\linkedlist\\doublylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\linkedlist\\nodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\linkedlist\\nodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_runner\\runall\\runall_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{098B24FA-3414-4D4A-A9AB-1710CC069944}|SD4_Runner\\SD4_Runner.csproj|solutionrelative:sd4_runner\\runall\\runall_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\utils\\listutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\utils\\listutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\utils\\stackutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\utils\\stackutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\utils\\queueutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\utils\\queueutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\queue\\dynamicqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\queue\\dynamicqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\queue\\fixedqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\queue\\fixedqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\interfaces\\icircularlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\interfaces\\icircularlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\interfaces\\ilinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\interfaces\\ilinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\interfaces\\istackfixedinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\interfaces\\istackfixedinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\interfaces\\istackdynamicinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\interfaces\\istackdynamicinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\interfaces\\istack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\interfaces\\istack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\interfaces\\iqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\interfaces\\iqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|c:\\lasalle\\winter2026\\sd4\\travaux\\sd4_solution_stack_queue_linkedlist\\sd4_lib\\sd4_lib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9724859D-3081-4574-B38E-ED6D7989CC84}|SD4_Lib\\SD4_Lib.csproj|solutionrelative:sd4_lib\\sd4_lib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 34,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Exercices_LinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\StructuresCode\\Exercices_LinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Exercices\\StructuresCode\\Exercices_LinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\StructuresCode\\Exercices_LinkedList.cs",
+              "RelativeToolTip": "SD4_Lib\\Exercices\\StructuresCode\\Exercices_LinkedList.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAowJwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:17:16.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CircularLinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\CircularLinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\LinkedList\\CircularLinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\CircularLinkedList.cs",
+              "RelativeToolTip": "SD4_Lib\\LinkedList\\CircularLinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:15:52.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoublyLinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\DoublyLinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\LinkedList\\DoublyLinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\DoublyLinkedList.cs",
+              "RelativeToolTip": "SD4_Lib\\LinkedList\\DoublyLinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:15:31.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ICircularList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\ICircularList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Interfaces\\ICircularList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\ICircularList.cs",
+              "RelativeToolTip": "SD4_Lib\\Interfaces\\ICircularList.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwAcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:03:18.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ILinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\ILinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Interfaces\\ILinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\ILinkedList.cs",
+              "RelativeToolTip": "SD4_Lib\\Interfaces\\ILinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:02:59.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Exercices_Queue.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\StructuresCode\\Exercices_Queue.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Exercices\\StructuresCode\\Exercices_Queue.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\StructuresCode\\Exercices_Queue.cs",
+              "RelativeToolTip": "SD4_Lib\\Exercices\\StructuresCode\\Exercices_Queue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:40:38.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "QueueUtils.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Utils\\QueueUtils.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Utils\\QueueUtils.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Utils\\QueueUtils.cs",
+              "RelativeToolTip": "SD4_Lib\\Utils\\QueueUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:36:53.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ListUtils.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Utils\\ListUtils.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Utils\\ListUtils.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Utils\\ListUtils.cs",
+              "RelativeToolTip": "SD4_Lib\\Utils\\ListUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:32:37.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FixedQueue.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Queue\\FixedQueue.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Queue\\FixedQueue.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Queue\\FixedQueue.cs",
+              "RelativeToolTip": "SD4_Lib\\Queue\\FixedQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:25:28.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IQueue.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IQueue.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Interfaces\\IQueue.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IQueue.cs",
+              "RelativeToolTip": "SD4_Lib\\Interfaces\\IQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:24:39.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DynamicQueue.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Queue\\DynamicQueue.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Queue\\DynamicQueue.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Queue\\DynamicQueue.cs",
+              "RelativeToolTip": "SD4_Lib\\Queue\\DynamicQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:21:12.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RunAll_Queue.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_Queue.cs",
+              "RelativeDocumentMoniker": "SD4_Runner\\RunAll\\RunAll_Queue.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_Queue.cs",
+              "RelativeToolTip": "SD4_Runner\\RunAll\\RunAll_Queue.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:50:28.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Exercices_Conventionnels_LinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_LinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_LinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_LinkedList.cs",
+              "RelativeToolTip": "SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_LinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:26:37.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Exercices_Conventionnels_Queue.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Queue.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Queue.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Queue.cs",
+              "RelativeToolTip": "SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Queue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:26:17.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Nodes.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\Nodes.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\LinkedList\\Nodes.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\Nodes.cs",
+              "RelativeToolTip": "SD4_Lib\\LinkedList\\Nodes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T05:48:38.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SinglyLinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\SinglyLinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\LinkedList\\SinglyLinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\LinkedList\\SinglyLinkedList.cs",
+              "RelativeToolTip": "SD4_Lib\\LinkedList\\SinglyLinkedList.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T05:46:33.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RunAll_LinkedList.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_LinkedList.cs",
+              "RelativeDocumentMoniker": "SD4_Runner\\RunAll\\RunAll_LinkedList.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_LinkedList.cs",
+              "RelativeToolTip": "SD4_Runner\\RunAll\\RunAll_LinkedList.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T05:43:33.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SD4_Lib",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\SD4_Lib.csproj",
+              "RelativeDocumentMoniker": "SD4_Lib\\SD4_Lib.csproj",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\SD4_Lib.csproj",
+              "RelativeToolTip": "SD4_Lib\\SD4_Lib.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-22T02:49:49.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Exercices_Stack.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\StructuresCode\\Exercices_Stack.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Exercices\\StructuresCode\\Exercices_Stack.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\StructuresCode\\Exercices_Stack.cs",
+              "RelativeToolTip": "SD4_Lib\\Exercices\\StructuresCode\\Exercices_Stack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T23:06:07.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RunAll_Master.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_Master.cs",
+              "RelativeDocumentMoniker": "SD4_Runner\\RunAll\\RunAll_Master.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_Master.cs",
+              "RelativeToolTip": "SD4_Runner\\RunAll\\RunAll_Master.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:59:34.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RunAll_Stack.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_Stack.cs",
+              "RelativeDocumentMoniker": "SD4_Runner\\RunAll\\RunAll_Stack.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\RunAll\\RunAll_Stack.cs",
+              "RelativeToolTip": "SD4_Runner\\RunAll\\RunAll_Stack.cs",
+              "ViewState": "AgIAAH4BAAAAAAAAAADwv4wBAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:59:01.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\Program.cs",
+              "RelativeDocumentMoniker": "SD4_Runner\\Program.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Runner\\Program.cs",
+              "RelativeToolTip": "SD4_Runner\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:57:48.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Exercices_Conventionnels_Stack.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Stack.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Stack.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Stack.cs",
+              "RelativeToolTip": "SD4_Lib\\Exercices\\ConventionnelCode\\Exercices_Conventionnels_Stack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:56:23.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DynamicStack.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Stack\\DynamicStack.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Stack\\DynamicStack.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Stack\\DynamicStack.cs",
+              "RelativeToolTip": "SD4_Lib\\Stack\\DynamicStack.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAUwFgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:52:16.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FixedStack.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Stack\\FixedStack.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Stack\\FixedStack.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Stack\\FixedStack.cs",
+              "RelativeToolTip": "SD4_Lib\\Stack\\FixedStack.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:51:35.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BenchmarkHelper.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Benchmark\\BenchmarkHelper.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Benchmark\\BenchmarkHelper.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Benchmark\\BenchmarkHelper.cs",
+              "RelativeToolTip": "SD4_Lib\\Benchmark\\BenchmarkHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:51:04.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StackUtils.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Utils\\StackUtils.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Utils\\StackUtils.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Utils\\StackUtils.cs",
+              "RelativeToolTip": "SD4_Lib\\Utils\\StackUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:50:28.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IStackDynamicInterface.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IStackDynamicInterface.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Interfaces\\IStackDynamicInterface.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IStackDynamicInterface.cs",
+              "RelativeToolTip": "SD4_Lib\\Interfaces\\IStackDynamicInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:49:17.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IStackFixedInterface.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IStackFixedInterface.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Interfaces\\IStackFixedInterface.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IStackFixedInterface.cs",
+              "RelativeToolTip": "SD4_Lib\\Interfaces\\IStackFixedInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:49:10.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IStack.cs",
+              "DocumentMoniker": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IStack.cs",
+              "RelativeDocumentMoniker": "SD4_Lib\\Interfaces\\IStack.cs",
+              "ToolTip": "C:\\LaSalle\\Winter2026\\SD4\\Travaux\\SD4_Solution_Stack_Queue_LinkedList\\SD4_Lib\\Interfaces\\IStack.cs",
+              "RelativeToolTip": "SD4_Lib\\Interfaces\\IStack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:48:45.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

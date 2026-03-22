@@ -1,0 +1,11 @@
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\bin\Debug\net8.0\SD4_Lib.deps.json
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\bin\Debug\net8.0\SD4_Lib.dll
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\bin\Debug\net8.0\SD4_Lib.pdb
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\SD4_Lib.GeneratedMSBuildEditorConfig.editorconfig
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\SD4_Lib.AssemblyInfoInputs.cache
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\SD4_Lib.AssemblyInfo.cs
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\SD4_Lib.csproj.CoreCompileInputs.cache
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\SD4_Lib.dll
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\refint\SD4_Lib.dll
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\SD4_Lib.pdb
+C:\LaSalle\Winter2026\SD4\Travaux\SD4_Solution_Stack_Queue_LinkedList\SD4_Lib\obj\Debug\net8.0\ref\SD4_Lib.dll

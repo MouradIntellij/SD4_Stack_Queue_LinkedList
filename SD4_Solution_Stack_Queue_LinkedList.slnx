@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SD4_Lib/SD4_Lib.csproj" />
+  <Project Path="SD4_Runner/SD4_Runner.csproj" />
+</Solution>
